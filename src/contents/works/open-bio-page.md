@@ -1,5 +1,5 @@
 ---
-period: 2026 - now
+period: Since 2026
 href: 'https://openbio.page/'
 stack:
   - TypeScript

@@ -116,7 +116,7 @@ section#home.relative.min-h-dvh.flex.items-center.overflow-hidden.bg-site-backgr
   .absolute.bottom-6.w-full.z-10
     p.site-container.text-center.font-mono.uppercase.text-site-muted(class="text-[10px] tracking-[0.2em]")
       span {{ formatted }}
-      span(aria-hidden="true") &nbsp;—&nbsp;
+      span(aria-hidden="true") &nbsp;·&nbsp;
       a.font-bold.text-site-heading.transition-colors(
         :href="CURRENT_LOCATION_URL"
         target="_blank"

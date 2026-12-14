@@ -1,5 +1,5 @@
 ---
-period: 2024 - now
+period: Since 2024
 href: "https://inksquad.com/en"
 stack:
   - Expo

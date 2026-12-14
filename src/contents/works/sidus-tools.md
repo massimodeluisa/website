@@ -1,5 +1,5 @@
 ---
-period: 2025 - now
+period: Since 2025
 href: "https://sidus.tools"
 stack:
   - TypeScript

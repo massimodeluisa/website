@@ -108,7 +108,7 @@ section.work-gallery(:aria-label="label")
     )
       img.block.w-full.h-auto(
         :src="src"
-        :alt="`${label} — image ${i + 1}`"
+        :alt="`${label}, image ${i + 1}`"
         loading="lazy"
         decoding="async"
         draggable="false"

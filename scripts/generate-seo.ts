@@ -143,7 +143,7 @@ function robots(): string {
     ['Googlebot', 'cohere-ai', 'YouBot', 'Diffbot', 'Timpibot'], // misc answer engines
   ]
   const blocks = [
-    '# robots.txt — https://deluisa.me',
+    '# robots.txt for https://deluisa.me',
     '# Classic search + AI answer engines welcome (2026 selective-allow policy).',
     '',
     'User-agent: *',
@@ -185,7 +185,7 @@ function rss(): string {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>${xml(SITE_NAME)} — Journal</title>
+    <title>${xml(SITE_NAME)} · Journal</title>
     <link>${SITE_URL}/blog</link>
     <atom:link href="${SITE_URL}/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Notes on systems, product, and technology.</description>
@@ -219,7 +219,7 @@ function atom(): string {
   const latest = blog[0]?.date || today
   return `<?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>${xml(SITE_NAME)} — Journal</title>
+  <title>${xml(SITE_NAME)} · Journal</title>
   <link href="${SITE_URL}/blog" rel="alternate"/>
   <link href="${SITE_URL}/atom.xml" rel="self"/>
   <id>${SITE_URL}/blog</id>
@@ -235,7 +235,7 @@ function jsonFeed(): string {
   return `${JSON.stringify(
     {
       version: 'https://jsonfeed.org/version/1.1',
-      title: `${SITE_NAME} — Journal`,
+      title: `${SITE_NAME} · Journal`,
       home_page_url: `${SITE_URL}/blog`,
       feed_url: `${SITE_URL}/feed.json`,
       description: 'Notes on systems, product, and technology.',
@@ -292,7 +292,7 @@ function brandFacts(): string {
 }
 
 function aiTxt(): string {
-  return `# ai.txt — https://deluisa.me
+  return `# ai.txt for https://deluisa.me
 # How AI systems may use this site (2026).
 
 User-Agent: *

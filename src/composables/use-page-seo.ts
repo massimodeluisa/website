@@ -73,7 +73,7 @@ export function usePageSeo(input: IPageSeo) {
 
   const fullTitle = computed(() => {
     const title = toValue(input.title)
-    return title ? `${title} — ${SITE_NAME}` : SITE_NAME
+    return title ? `${title} · ${SITE_NAME}` : SITE_NAME
   })
   const description = computed(() => toValue(input.description))
   const canonical = computed(() => `${SITE_URL}${localePath(basePath.value, current.value)}`)
@@ -141,9 +141,9 @@ export function usePageSeo(input: IPageSeo) {
         hreflang: 'x-default',
         href: `${SITE_URL}${localePath(basePath.value, 'en')}`,
       },
-      { rel: 'alternate', type: 'application/rss+xml', href: `${SITE_URL}/rss.xml`, title: `${SITE_NAME} — Journal` },
-      { rel: 'alternate', type: 'application/feed+json', href: `${SITE_URL}/feed.json`, title: `${SITE_NAME} — Journal` },
-      { rel: 'alternate', type: 'application/atom+xml', href: `${SITE_URL}/atom.xml`, title: `${SITE_NAME} — Journal` },
+      { rel: 'alternate', type: 'application/rss+xml', href: `${SITE_URL}/rss.xml`, title: `${SITE_NAME} · Journal` },
+      { rel: 'alternate', type: 'application/feed+json', href: `${SITE_URL}/feed.json`, title: `${SITE_NAME} · Journal` },
+      { rel: 'alternate', type: 'application/atom+xml', href: `${SITE_URL}/atom.xml`, title: `${SITE_NAME} · Journal` },
       { rel: 'me', href: PROFILES.github },
       { rel: 'me', href: PROFILES.linkedin },
       { rel: 'me', href: PROFILES.x },

@@ -1,4 +1,4 @@
-# robots.txt — https://deluisa.me
+# robots.txt for https://deluisa.me
 # Classic search + AI answer engines welcome (selective-allow policy).
 
 User-agent: *

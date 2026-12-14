@@ -132,7 +132,7 @@ onUnmounted(stop)
     v-for="(src, i) in images"
     :key="src + i"
     :src="src"
-    :alt="`${label} — ${i + 1}`"
+    :alt="`${label}, ${i + 1}`"
     decoding="async"
     draggable="false"
   )

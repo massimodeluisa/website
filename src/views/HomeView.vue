@@ -43,7 +43,7 @@ useJsonLd({
       '@type': 'ProfilePage',
       '@id': `${SITE_URL}/#profilepage`,
       url: SITE_URL,
-      name: 'Massimo De Luisa — CTO & Product Engineer',
+      name: 'Massimo De Luisa · CTO & Product Engineer',
       isPartOf: { '@id': WEBSITE_ID },
       author: { '@id': PERSON_ID },
       creator: { '@id': PERSON_ID },
