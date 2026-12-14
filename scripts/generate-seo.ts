@@ -393,6 +393,33 @@ function llmsFull(): string {
   return out.join('\n')
 }
 
+/*
+ * Kizuna Search lived under /kizunasearch until December 2026. GitHub Pages has
+ * no redirects, so each old address keeps a static page that names the new
+ * canonical and sends the visitor on.
+ */
+const MOVED_PAGES: ReadonlyArray<readonly [string, string]> = [
+  ['/work/kizunasearch', '/work/kizuna-search'],
+  ['/blog/2026-12-12-kizunasearch', '/blog/2026-12-12-kizuna-search'],
+  ['/articles/2026-12-12-kizunasearch', '/blog/2026-12-12-kizuna-search'],
+]
+
+function movedPage(lang: string, to: string): string {
+  const url = `${SITE_URL}${to}`
+  return `<!doctype html>
+<html lang="${lang}">
+<head>
+<meta charset="utf-8">
+<title>${xml(SITE_NAME)}</title>
+<link rel="canonical" href="${xml(url)}">
+<meta name="robots" content="noindex, follow">
+<meta http-equiv="refresh" content="0; url=${xml(to)}">
+</head>
+<body><a href="${xml(to)}">${xml(url)}</a></body>
+</html>
+`
+}
+
 if (!existsSync(DIST)) {
   console.error('[seo] dist/ not found — run this after `vite-ssg build`.')
   process.exit(1)
@@ -416,6 +443,15 @@ writeFileSync(join(wellKnown, 'security.txt'), securityTxt())
 /* GitHub Pages SPA fallback: unknown URLs serve 404.html → the app routes to the 404 view. */
 writeFileSync(join(DIST, '404.html'), readFileSync(join(DIST, 'index.html'), 'utf8'))
 
+for (const prefix of LOCALES) {
+  const base = prefix ? `/${prefix}` : ''
+  for (const [from, to] of MOVED_PAGES) {
+    const dir = join(DIST, `${base}${from}`)
+    mkdirSync(dir, { recursive: true })
+    writeFileSync(join(dir, 'index.html'), movedPage(prefix || 'en', `${base}${to}`))
+  }
+}
+
 /*
  * Local sibling only. CI updates massimodeluisa/massimodeluisa from deploy.yml
  * after this build, using dist/feed.json.
@@ -434,5 +470,5 @@ if (existsSync(profileSync) && existsSync(profileReadme)) {
 }
 
 console.log(
-  `[seo] wrote sitemap.xml (${pages.length * LOCALES.length} urls), robots.txt, rss.xml, atom.xml, feed.json, llms.txt, llms-full.txt, ai.txt, humans.txt, .well-known/*, 404.html`,
+  `[seo] wrote sitemap.xml (${pages.length * LOCALES.length} urls), robots.txt, rss.xml, atom.xml, feed.json, llms.txt, llms-full.txt, ai.txt, humans.txt, .well-known/*, 404.html, ${MOVED_PAGES.length * LOCALES.length} moved-page stubs`,
 )
