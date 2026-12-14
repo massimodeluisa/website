@@ -2,7 +2,7 @@
 title: Kizuna Search
 eyebrow: Ricerca che perdona i refusi, per Supabase
 role: Founder, prodotto e systems architecture
-summary: Qualcuno scrive "headpones" e trova comunque le cuffie. Kizuna Search scrive gli indici PGroonga e una funzione di ricerca nel tuo progetto Supabase, così l’indice cambia a ogni scrittura e la row-level security decide ancora cosa può trovare ciascuno.
+summary: Kizuna Search aggiunge a un progetto Supabase una ricerca che perdona i refusi, scrivendo gli indici PGroonga e una funzione di ricerca direttamente nel suo database Postgres, così l’indice cambia nella stessa scrittura della riga che descrive e la row-level security decide ancora cosa può trovare ciascuno.
 seoTitle: Kizuna Search, ricerca che perdona i refusi dentro Supabase
 seoDescription: Kizuna Search scrive gli indici PGroonga e una funzione di ricerca nel tuo progetto Supabase. Le ricerche perdonano i refusi, l’indice cambia a ogni scrittura e la row-level security decide ancora cosa può trovare ciascuno.
 highlights:

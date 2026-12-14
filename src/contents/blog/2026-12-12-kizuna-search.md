@@ -5,7 +5,7 @@ category: tech
 excerpt: On 12 December I published Kizuna Search, an open-source alpha that builds typo-tolerant search inside a Supabase project on top of PGroonga, so the platforms I build no longer need a Typesense server and a sync pipeline running beside the database, and row-level security keeps deciding what each person can find.
 readingTime: 14
 cover: /journal/2026-12-12/kizuna-search-og.webp
-coverAlt: Kizuna Search finds four headphones for "headpones" and highlights the letters that match
+coverAlt: Kizuna Search search results for a misspelled query, with the matching letters highlighted
 ---
 
 On 12 December I published [Kizuna Search](https://search.kizunasync.com/), an open-source tool, still in alpha, that gives a Supabase project typo-tolerant search by writing [PGroonga](https://pgroonga.github.io/) indexes and a search function straight into the project's own Postgres database, so that the index changes in the same write as the row it describes and row-level security goes on deciding what each person is allowed to find.

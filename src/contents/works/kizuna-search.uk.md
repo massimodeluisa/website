@@ -2,7 +2,7 @@
 title: Kizuna Search
 eyebrow: Пошук для Supabase, який пробачає одруківки
 role: Founder, product and systems architecture
-summary: Людина набирає «headpones» і все одно знаходить навушники. Kizuna Search записує індекси PGroonga і функцію пошуку у твій проєкт Supabase, тож індекс змінюється з кожним записом, а що кому можна знайти, і далі вирішує row-level security.
+summary: Kizuna Search додає до проєкту Supabase пошук, який пробачає одруківки, записуючи індекси PGroonga і функцію пошуку просто в базу даних Postgres проєкту, тож індекс змінюється в тому самому записі, що й рядок, який він описує, а що кому можна знайти, і далі вирішує row-level security.
 seoTitle: Kizuna Search, пошук з одруківками просто в Supabase
 seoDescription: Kizuna Search записує індекси PGroonga і функцію пошуку у твій проєкт Supabase. Пошук пробачає одруківки, індекс змінюється з кожним записом, а що кому можна знайти, і далі вирішує row-level security.
 highlights:

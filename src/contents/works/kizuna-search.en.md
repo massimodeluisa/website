@@ -2,7 +2,7 @@
 title: Kizuna Search
 eyebrow: Typo-tolerant search for Supabase
 role: Founder, product and systems architecture
-summary: Someone types "headpones" and still finds the headphones. Kizuna Search writes PGroonga indexes and a search function into your Supabase project, so the index changes with every write and row-level security still decides what each person can find.
+summary: Kizuna Search adds typo-tolerant search to a Supabase project by writing PGroonga indexes and a search function straight into its Postgres database, so the index changes in the same write as the row it describes and row-level security still decides what each person can find.
 seoTitle: Kizuna Search, typo-tolerant search inside Supabase
 seoDescription: Kizuna Search writes PGroonga indexes and a search function into your Supabase project. Searches forgive typos, the index changes with every write, and row-level security still decides what each person can find.
 highlights:

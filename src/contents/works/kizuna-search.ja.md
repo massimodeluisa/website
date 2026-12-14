@@ -2,7 +2,7 @@
 title: Kizuna Search
 eyebrow: Supabase のための、タイプミスに強い検索
 role: Founder, product and systems architecture
-summary: 「headpones」と打っても、ヘッドホンが見つかります。Kizuna Search は Supabase プロジェクトに PGroonga のインデックスと検索関数を書き込みます。インデックスは書き込みのたびに更新され、誰が何を見つけられるかは引き続き行レベルセキュリティが決めます。
+summary: Kizuna Search は、PGroonga のインデックスと検索関数を Supabase プロジェクトの Postgres データベースに直接書き込み、タイプミスに強い検索を追加します。インデックスは対象の行と同じ書き込みで更新され、誰が何を見つけられるかは引き続き行レベルセキュリティが決めます。
 seoTitle: Kizuna Search、Supabase の中で動くタイプミスに強い検索
 seoDescription: Kizuna Search は Supabase プロジェクトに PGroonga のインデックスと検索関数を書き込みます。検索はタイプミスを許容し、インデックスは書き込みごとに更新され、誰が何を見つけられるかは行レベルセキュリティが決めます。
 highlights:

@@ -2,7 +2,7 @@
 title: Kizuna Search
 eyebrow: Поиск для Supabase, который прощает опечатки
 role: Founder, product and systems architecture
-summary: Человек набирает «headpones» и всё равно находит наушники. Kizuna Search записывает индексы PGroonga и функцию поиска в твой проект Supabase, поэтому индекс меняется с каждой записью, а что кому можно найти, по-прежнему решает row-level security.
+summary: Kizuna Search добавляет в проект Supabase поиск, который прощает опечатки, записывая индексы PGroonga и функцию поиска прямо в базу данных Postgres проекта, поэтому индекс меняется в той же записи, что и строка, которую он описывает, а что кому можно найти, по-прежнему решает row-level security.
 seoTitle: Kizuna Search, поиск с опечатками прямо в Supabase
 seoDescription: Kizuna Search записывает индексы PGroonga и функцию поиска в твой проект Supabase. Поиск прощает опечатки, индекс меняется с каждой записью, а что кому можно найти, по-прежнему решает row-level security.
 highlights:
