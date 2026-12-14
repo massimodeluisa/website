@@ -280,6 +280,7 @@ function brandFacts(): string {
         { name: 'Images in motion', url: 'https://iim.smartsquad.io/', role: 'author' },
         { name: 'Open Bio Page', url: 'https://openbio.page/', role: 'author' },
         { name: 'Kizuna Sync', url: 'https://kizunasync.com/', role: 'author' },
+        { name: 'Kizuna Search', url: 'https://search.kizunasync.com/', role: 'author' },
       ],
       contact: { page: `${SITE_URL}/#contact` },
       citation: { preferred: SITE_URL, llms: `${SITE_URL}/llms.txt` },
@@ -352,9 +353,9 @@ function llmsTxt(): string {
 ## About
 
 - Massimo De Luisa is a CTO & Product Engineer moving to San Francisco, CA.
-- He builds platforms, mobile apps and AI-assisted workflows as CTO at Smart Squad and Inksquad, and ships IsReady.AI, SIDUS, Images in motion, Open Bio Page, and Kizuna Sync.
+- He builds platforms, mobile apps and AI-assisted workflows as CTO at Smart Squad and Inksquad, and ships IsReady.AI, SIDUS, Images in motion, Open Bio Page, Kizuna Sync, and Kizuna Search.
 - Core stack: Vue, TypeScript, Tailwind, Supabase, Expo/Swift, and long-context AI tooling.
-- Currently shipping: Inksquad (tattoo ecosystem), IsReady.AI (AI readiness / GEO scanner), Images in motion (iim.smartsquad.io), SIDUS (open-source space engineering tools), Open Bio Page (openbio.page), Kizuna Sync (kizunasync.com).
+- Currently shipping: Inksquad (tattoo ecosystem), IsReady.AI (AI readiness / GEO scanner), Images in motion (iim.smartsquad.io), SIDUS (open-source space engineering tools), Open Bio Page (openbio.page), Kizuna Sync (kizunasync.com), Kizuna Search (search.kizunasync.com).
 - Experimenting with Rust alongside TypeScript and Swift.
 - Site available in English, Italian, Japanese, Russian and Ukrainian.
 

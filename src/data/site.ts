@@ -5,7 +5,7 @@ export const SITE_NAME = 'Massimo De Luisa'
 export const SITE_EMAIL = 'massimodeluisa@me.com'
 export const SITE_ROLE = 'CTO & Product Engineer'
 export const SITE_SUMMARY =
-  'CTO and product engineer. I build platforms, mobile apps, and AI-assisted workflows that stay simple under pressure. Shipping Inksquad, isready.ai, SIDUS, Images in motion, Open Bio Page, and Kizuna Sync. Experimenting with Rust. Moving to San Francisco, CA.'
+  'CTO and product engineer. I build platforms, mobile apps, and AI-assisted workflows that stay simple under pressure. Shipping Inksquad, isready.ai, SIDUS, Images in motion, Open Bio Page, Kizuna Sync, and Kizuna Search. Experimenting with Rust. Moving to San Francisco, CA.'
 export const TWITTER_HANDLE = '@massimodeluisa'
 
 export const PERSON_ID = `${SITE_URL}/#person`
@@ -25,6 +25,7 @@ export const PROFILES = {
   iim: 'https://iim.smartsquad.io/',
   openBio: 'https://openbio.page/',
   kizunaSync: 'https://kizunasync.com/',
+  kizunaSearch: 'https://search.kizunasync.com/',
 } as const
 
 export const SAME_AS = [
@@ -37,4 +38,5 @@ export const SAME_AS = [
   PROFILES.iim,
   PROFILES.openBio,
   PROFILES.kizunaSync,
+  PROFILES.kizunaSearch,
 ] as const
