@@ -99,13 +99,13 @@ const works = readContent('works')
 
 /*
  * satori can't parse Geist's variable font (fvar table), so the cards use static
- * Inter .woff weights from @fontsource (the site itself still ships Geist).
+ * Inter .woff2 weights from @fontsource (the site itself still ships Geist).
  */
 const FONT_DIR = join(ROOT, 'node_modules/@fontsource/inter/files')
 const WEIGHTS = [400, 600, 700] as const
 const FONTS: SatoriOptions['fonts'] = WEIGHTS.map((weight) => ({
   name: 'Inter',
-  data: readFileSync(join(FONT_DIR, `inter-latin-${weight}-normal.woff`)),
+  data: readFileSync(join(FONT_DIR, `inter-latin-${weight}-normal.woff2`)),
   weight,
   style: 'normal' as const,
 }))
